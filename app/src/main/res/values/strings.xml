@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AyX Paste</string>
+    <string name="accessibility_label">AyX Paste Expander</string>
+    <string name="accessibility_description">Expands your snippets (like .upi) and AI triggers (..ai, ..ea, ..ra) in text fields. Never reads password fields.</string>
+</resources>
